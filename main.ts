@@ -10,4 +10,4 @@ const repoDir = fileURLToPath(new URL('.', import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(repoDir, 'entry.png'), join(outDir, 'entry.png'));
-console.error('dawn loaf delivered to ' + outDir);
+console.error('dawn loaf delivered, still steaming, to ' + outDir);
